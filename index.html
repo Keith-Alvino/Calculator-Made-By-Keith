@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CALCULATOR</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="circle circle1"></div>
+    <div class="circle circle2"></div>
+    <div class="container"></div>
+
+    <div class="bubble bubble1"></div>
+    <div class="bubble bubble2"></div>
+    <div class="bubble bubble3"></div>
+
+    <div class="math">+</div>
+    <div class="math kali">×</div>
+    <div class="math bagi">÷</div>
+    <div class="math akar">√</div>
+    <div class="math phi">π</div>
+
+    <div class="grid-bg"></div>
+
+    <div class="math plus">+</div>
+<div class="math kali">×</div>
+<div class="math bagi">÷</div>
+<div class="math akar">√</div>
+<div class="math phi">π</div>
+<div class="math sigma">Σ</div>
+<div id="clock"></div>
+<div id="clock">
+    🕒 <span id="time"></span>
+</div>
+
+<div class="star s1"></div>
+<div class="star s2"></div>
+<div class="star s3"></div>
+<div class="star s4"></div>
+
+<footer>
+    Made By KEITH ALVINO HUANG
+</footer>
+
+<div class="loading"></div>
+
+    <div class="calculator">
+        <h2>🧮 Calculator Keith</h2>
+        <input type="text" id="display" disabled>
+         <div class="button">
+            <button class="btn" onclick="appendValue('7')">7</button>
+            <button class="btn" onclick="appendValue('8')">8</button>
+            <button class="btn" onclick="appendValue('9')">9</button>
+            <button class="btn operator" onclick="appendValue('/')">/</button>
+            <button class="btn" onclick="appendValue('4')">4</button>
+            <button class="btn" onclick="appendValue('5')">5</button>
+            <button class="btn" onclick="appendValue('6')">6</button>
+            <button class="btn operator" onclick="appendValue('*')"">X</button>
+            <button class="btn" onclick="appendValue('1')">1</button>
+            <button class="btn" onclick="appendValue('2')">2</button>
+            <button class="btn" onclick="appendValue('3')">3</button>
+            <button class="btn operator" onclick="appendValue('-')">-</button>
+            <button class="btn" onclick="appendValue('0')">0</button>
+            <button class="btn" onclick="appendValue('.')">.</button>
+            <button class="btn operator" onclick="calculate()">=</button>
+            <button class="btn" onclick="appendValue('+')">+</button>
+            <button class="btn clear" onclick="clearDisplay()">RESET</button>
+         </div>
+    </div>
+
+    <div class="sidebar">
+        <h2>📚 Rumus Matematika</h2>
+
+        <div class="card">
+            <h4>Penjumlahan</h4>
+            <p>a + b</p>
+        </div>
+
+        <div class="card">
+            <h4>Pengurangan</h4>
+            <p>a - b</p>
+        </div>
+
+        <div class="card">
+            <h4>Perkalian</h4>
+            <p>a × b</p>
+        </div>
+
+        <div class="card">
+            <h4>Pembagian</h4>
+            <p>a ÷ b</p>
+        </div>
+
+        <div class="card">
+            <h4>Persentase</h4>
+            <p>(nilai ÷ total) × 100%</p>
+        </div>
+
+        <div class="card">
+            <h4>Pangkat</h4>
+            <p>a²</p>
+        </div>
+
+        <div class="card">
+            <h4>Akar</h4>
+            <p>√a</p>
+        </div>
+
+    </div>
+
+</div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
